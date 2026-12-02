@@ -1,0 +1,6 @@
+.env
+work/
+__pycache__/
+.pytest_cache/
+*.pdf
+*.review.txt

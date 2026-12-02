@@ -1,0 +1,20 @@
+{
+  "hyperthyroidism": "فرط نشاط الغدة الدرقية (Hyperthyroidism)",
+  "hypothyroidism": "قصور الغدة الدرقية (Hypothyroidism)",
+  "thyrotoxicosis": "التسمم الدرقي (Thyrotoxicosis)",
+  "thyroid storm": "العاصفة الدرقية (Thyroid storm)",
+  "agranulocytosis": "ندرة المحببات (Agranulocytosis)",
+  "hepatotoxicity": "السمية الكبدية (Hepatotoxicity)",
+  "adverse effects": "الآثار الجانبية (Adverse effects)",
+  "mechanism of action": "آلية العمل (Mechanism of action)",
+  "contraindications": "موانع الاستعمال (Contraindications)",
+  "indications": "دواعي الاستعمال (Indications)",
+  "bone resorption": "ارتشاف العظم (Bone resorption)",
+  "parathyroid hormone": "هرمون جار الدرقية (PTH)",
+  "iodide": "اليوديد (Iodide)",
+  "iodine": "اليود (Iodine)",
+  "clearance": "التصفية (Clearance)",
+  "euthyroid": "وظيفة درقية طبيعية (Euthyroid)",
+  "negative feedback": "التغذية الراجعة السلبية (Negative feedback)",
+  "ICD and LOINC identifiers": "Preserve codes exactly; never infer a diagnosis or assign new codes."
+}
